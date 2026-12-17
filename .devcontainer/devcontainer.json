@@ -6,7 +6,7 @@
   "build": {
     "dockerfile": "Dockerfile",
     // The pinned FROM image in .devcontainer/Dockerfile picks the Node version. Keep VARIANT in sync.
-    "args": { "VARIANT": "26" }
+    "args": { "VARIANT": "2" }
   },
 
   // Install features. Type 'feature' in the VS Code command palette for a full list.
